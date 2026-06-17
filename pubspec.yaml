@@ -1,0 +1,60 @@
+name: smart_expense_tracker
+description: "A Smart Expense Tracker & Personal Finance Manager app using Hive, Provider, FL Chart, and Clean Architecture."
+publish_to: 'none' # Prevent accidental publishing to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Cryptography for Password Hashing
+  crypto: ^3.0.3
+
+  # Analytics & Charts (Reserved for upcoming features)
+  fl_chart: ^1.2.0
+
+  # Local Notifications
+  flutter_local_notifications: ^17.0.0
+
+  # 🔥 REQUIRED FOR CLOSED APP NOTIFICATIONS: Background processing service
+  workmanager: ^0.6.0
+
+  # Date & Time Formatting (Required for Expense Module)
+  intl: ^0.19.0
+
+  # REQUIRED FOR SCHEDULING: Evening expense logging reminder support
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+
+  # 🔥 REQUIRED FOR AUTOMATIC LOGO GENERATION
+  flutter_launcher_icons: ^0.13.1
+
+# ⚙️ LOGO CONFIGURATION BLOCK:
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/app_logo.png" # 👈 Assets folder mein 'app_logo.png' rakhna mat bhoolna bhai
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # 🔥 ASSETS CONFIGURATION: Assets folder ko project mein enable karne ke liye
+  assets:
+    - assets/
